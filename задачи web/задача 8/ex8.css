@@ -1,0 +1,12 @@
+.cont{
+    display: grid;
+    grid-template-columns: repeat(3, 100px);
+    grid-template-rows: repeat(3, 100px);
+    justify-self:center;
+}
+.pole{
+    border: 5px solid black
+}
+p{
+    justify-self: center;
+}

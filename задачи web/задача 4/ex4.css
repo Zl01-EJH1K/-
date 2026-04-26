@@ -1,0 +1,13 @@
+.str{
+    height: 100vh;
+    
+}
+.header{
+    height: 100px;
+    background-color: aquamarine;
+}
+
+.footer{
+    height: 80px;
+    background-color: aquamarine;
+}

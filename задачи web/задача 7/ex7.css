@@ -1,0 +1,44 @@
+.cont{
+    display:grid;
+    grid-template-columns: repeat(4, 1fr);
+    grid-template-rows:repeat(3, 100px);
+    gap:10px;
+    grid-template-areas:
+        "x1 x1 x2 x3"
+        "x4 x5 x6 x3"
+        "x7 x8 . ."
+}
+
+.x1{
+    grid-area:x1;
+    background-color: red;
+}
+.x2{
+    grid-area:x2;
+    background-color: blue;
+}
+.x3{
+    grid-area:x3;
+    background-color: green;
+}
+.x4{
+    grid-area:x4;
+    background-color: blue;
+}
+.x5{
+    grid-area:x5;
+    background-color: blue;
+}
+.x6{
+    grid-area:x6;
+    background-color: blue;
+}
+.x7{
+    grid-area:x7;
+    background-color: blue;
+}
+.x8{
+    grid-area:x8;
+    background-color: blue;
+}
+

@@ -1,0 +1,26 @@
+.cont{
+    border: 5px solid black;
+    border-radius: 50px;
+    justify-content: center;
+    height: 500px;
+    width: 600px;
+    justify-self: center;
+}
+figure{
+    display: flex;
+    font-size: 50px;
+    justify-content: center;
+    width: 100%;
+    justify-self: center;
+}
+text{
+    display: inline;
+    justify-content: upset space-around;
+    justify-self: center;
+}
+p{
+    
+    border: 3px solid black;
+    border-radius: 10px;
+}
+
